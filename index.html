@@ -9,7 +9,7 @@
 <meta property="og:title" content="Abhinav – Developer Portfolio"><meta property="og:type" content="website">
 <meta property="og:description" content="Python, C and Java developer learning web development. Projects: HomeValueAI, Exam-Tracker for CUET, Apex Gaming Hub.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Abhinav Prakhar","jobTitle":"Developer","email":"mailto:abhinavprakharsrivastav@gmail.com","sameAs":["https://github.com/abhinavprakharsrivastav-glitch","https://www.linkedin.com/in/abhinav-prakhar-srivastav-031b73361","https://instagram.com/prakhar_abhinv"]}</script>
-<meta name="description" content="Abhinav codes in Python, C and Java and is learning web development. See his projects, learning log and how to get in touch.">
+<meta name="description" content="Abhinav codes in Python, C and Java and is learning web development. See his projects and how to get in touch.">
 <meta name="theme-color" content="#150f24">
 <meta property="og:title" content="Abhinav – Developer">
 <meta property="og:description" content="Python, C and Java developer learning web development. Three projects built.">
@@ -75,15 +75,17 @@ pre{margin:0;background:var(--win);border:2px solid var(--line);border-radius:10
 .chip{font:500 .85rem var(--mono);background:var(--win);color:var(--ink);border:2px solid var(--line);border-radius:999px;padding:.35rem .95rem;cursor:pointer}
 .chip:hover{border-color:var(--a)}.chip[aria-pressed="true"]{background:var(--a);color:var(--on-a);border-color:var(--a)}
 #fstat{color:var(--dim);font-size:.85rem;margin:0 0 1.6rem;min-height:1.6em}
-.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.4rem}
-.card{perspective:900px;min-height:15rem;transition:opacity .3s}
+.projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem;align-items:stretch}
+@media (max-width:980px){.projects{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.projects{grid-template-columns:minmax(0,1fr)}}
+.card{perspective:900px;display:flex;transition:opacity .3s}
 .card.dim{opacity:.22}
-.in{position:relative;height:100%;min-height:15rem;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.3,1.3,.5,1)}
+.in{display:grid;width:100%;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.3,1.3,.5,1)}
 .card.flip .in{transform:rotateY(180deg)}
-.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:2px solid var(--ink);border-radius:12px;background:var(--win);padding:1.4rem;display:flex;flex-direction:column;gap:.6rem;box-shadow:6px 6px 0 var(--b)}
+.face{grid-area:1/1;box-sizing:border-box;min-width:0;min-height:15rem;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:2px solid var(--ink);border-radius:12px;background:var(--win);padding:1.4rem;display:flex;flex-direction:column;gap:.6rem;box-shadow:6px 6px 0 var(--b)}
 .face.back{transform:rotateY(180deg);box-shadow:6px 6px 0 var(--a)}
-.face h3{font:800 1.5rem var(--disp);margin:0}.face p{margin:0;color:var(--dim);flex:1}.face small{color:var(--a)}
-.fb{align-self:flex-start;font:500 .8rem var(--mono);background:none;color:var(--ink);border:2px solid var(--line);border-radius:6px;padding:.25rem .7rem;cursor:pointer}
+.face h3{font:800 1.3rem/1.25 var(--disp);margin:0;overflow-wrap:break-word}.face p{margin:0;color:var(--dim);flex:1}.face small{color:var(--a)}
+.fb{align-self:flex-start;margin-top:.4rem;font:500 .8rem var(--mono);background:none;color:var(--ink);border:2px solid var(--line);border-radius:6px;padding:.25rem .7rem;cursor:pointer}
 .fb:hover{border-color:var(--b)}
 
 /* typing test */
@@ -122,7 +124,6 @@ footer{border-top:2px solid var(--line);padding:2rem 0 6rem;color:var(--dim);fon
 .cf{position:fixed;top:-20px;width:10px;height:14px;z-index:70;pointer-events:none;border-radius:2px}
 #resume{display:none}
 @media print{body{background:#fff!important}body *{visibility:hidden}#resume,#resume *{visibility:visible}#resume{display:block;position:absolute;left:0;top:0;width:100%;padding:2rem;color:#000;font:14px/1.6 Georgia,serif}#resume h1{font:700 28px Georgia,serif;margin:0}#resume h2{font:700 16px Georgia,serif;border-bottom:1px solid #000;margin:1.2rem 0 .4rem}#resume h2::after{display:none}}
-#codeout{white-space:pre-wrap;margin-top:1rem;color:var(--a);min-height:3.4em}
 .road{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1.2rem}
 .col{border:2px solid var(--line);border-radius:12px;background:var(--win);padding:1.2rem}
 .col h3{font:800 1.2rem var(--disp);margin:0 0 .8rem}
@@ -133,11 +134,7 @@ footer{border-top:2px solid var(--line);padding:2rem 0 6rem;color:var(--dim);fon
 .box h3{font:800 1.4rem var(--disp);margin:0 0 .4rem}
 .skip{position:absolute;left:-999px;top:0;z-index:100;background:var(--a);color:var(--on-a);padding:.5rem 1rem}.skip:focus{left:0}
 #up{position:fixed;left:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:25;display:none}#up.on{display:block}
-#logs{margin-top:1.2rem}
 #rview{background:#fff;color:#1b1b1b;border-color:#1b1b1b}#rview h2{color:#1b1b1b;border-bottom:1px solid #ccc;padding-bottom:.2rem;font-size:1.2rem;margin:1.2rem 0 .4rem}#rview h2::after{display:none}#rview ul{margin:.3rem 0;padding-left:1.2rem}#rview p{margin:.3rem 0}#rview>:first-child{margin-top:0}
-#tpanel{display:grid;gap:1rem}#tpanel pre{margin:0}
-#bars{display:flex;align-items:flex-end;gap:3px;height:12rem;border:2px solid var(--ink);border-radius:12px;background:var(--win);padding:.8rem}
-#bars i{flex:1;background:var(--a);border-radius:3px 3px 0 0}#bars i.cmp{background:var(--b)}#bars i.done{background:var(--y)}
 html.hc{filter:contrast(1.3)}
 .snip .top{display:flex;justify-content:space-between;align-items:center;gap:.6rem}.snip h3{margin:0}
 .tag{font-size:.75rem;color:var(--a);border:2px solid var(--line);border-radius:999px;padding:0 .6rem}
@@ -156,7 +153,7 @@ html.hc{filter:contrast(1.3)}
 <a class="skip" href="#top">Skip to content</a>
 <header class="head"><div class="wrap">
   <button class="logo" id="logo" type="button" aria-label="Abhinav (click five times for a surprise)">Abhinav</button>
-  <nav class="nav" aria-label="Sections"><a href="#about">About</a><a href="#languages">Languages</a><a href="#roadmap">Roadmap</a><a href="#education">Education</a><a href="#work">Work</a><a href="#log">Log</a><a href="#tools">Tools</a><a href="#contact">Contact</a><a href="#inbox" id="inavl" hidden>Inbox</a></nav>
+  <nav class="nav" aria-label="Sections"><a href="#about">About</a><a href="#languages">Languages</a><a href="#roadmap">Roadmap</a><a href="#education">Education</a><a href="#work">Work</a><a href="#contact">Contact</a><a href="#inbox" id="inavl" hidden>Inbox</a></nav>
   <button class="kbtn" id="open" type="button" aria-label="Open command menu">⌘K</button>
 </div></header>
 
@@ -204,22 +201,6 @@ html.hc{filter:contrast(1.3)}
 <section id="languages"><div class="wrap">
   <h2>Languages</h2><p class="sub">I know Python, C and Java. Here is the same program in each. Pick a language and run it.</p>
   <div class="tabs chips" id="ltabs" role="group" aria-label="Language"></div>
-  <pre id="lcode"></pre>
-  <div class="btns" style="margin-top:1rem"><button class="btn main" id="lrun" type="button">Run FizzBuzz</button><button class="btn" id="lcopy" type="button">Copy code</button></div>
-  <pre id="codeout" aria-live="polite"></pre>
-</div></section>
-
-<section id="tools"><div class="wrap">
-  <h2>Dev tools</h2><p class="sub">Small utilities that run in your browser. Nothing you type is sent anywhere.</p>
-  <div class="chips" id="ttabs"></div><div class="box" id="tpanel"></div>
-</div></section>
-
-<section id="algo"><div class="wrap">
-  <h2>Algorithm visualizer</h2><p class="sub">Watch how sorting works step by step. I like to understand an algorithm before I use it.</p>
-  <div class="chips" id="alg"></div>
-  <div id="bars" role="img" aria-label="Bars being sorted"></div>
-  <div class="btns" style="margin-top:1rem"><button class="btn main" id="asort" type="button">Sort</button><button class="btn" id="ashuf" type="button">Shuffle</button></div>
-  <p id="astat" class="sub" style="margin:.8rem 0 0" aria-live="polite"></p>
 </div></section>
 
 <section id="work"><div class="wrap">
@@ -259,11 +240,6 @@ html.hc{filter:contrast(1.3)}
 <section id="services"><div class="wrap">
   <h2>What I can build</h2><p class="sub">Small, well-made things. Edit these cards to match what you offer.</p>
   <div class="projects" id="svc"></div>
-</div></section>
-
-<section id="log"><div class="wrap">
-  <h2>Learning log</h2><p class="sub">Short notes from my learning, newest first. Filter by topic.</p>
-  <div class="chips" id="logchips"></div><div id="logs"></div>
 </div></section>
 
 <section id="faq"><div class="wrap">
@@ -307,7 +283,7 @@ html.hc{filter:contrast(1.3)}
 </div></section>
 </main>
 <button class="kbtn" id="up" type="button" aria-label="Back to top">↑ Top</button>
-<footer><div class="wrap">© 2026 Abhinav Prakhar. <a href="https://www.linkedin.com/in/abhinav-prakhar-srivastav-031b73361">LinkedIn</a>, <a href="https://instagram.com/prakhar_abhinv">Instagram</a>, <a href="mailto:abhinavprakharsrivastav@gmail.com">Email</a>. Shortcuts: press g, then a / l / w / t / c. Hint: click the logo five times.<p id="tip" style="margin:.6rem 0 0;color:var(--y)"></p><div id="shr" class="links"></div></div></footer>
+<footer><div class="wrap">© 2026 Abhinav Prakhar. <a href="https://www.linkedin.com/in/abhinav-prakhar-srivastav-031b73361">LinkedIn</a>, <a href="https://instagram.com/prakhar_abhinv">Instagram</a>, <a href="mailto:abhinavprakharsrivastav@gmail.com">Email</a>. Shortcuts: press g, then a / l / r / w / c. Hint: click the logo five times.<p id="tip" style="margin:.6rem 0 0;color:var(--y)"></p><div id="shr" class="links"></div></div></footer>
 
 <div id="resume" aria-hidden="true"><h1>Abhinav Prakhar</h1><p>Developer (Python, C, Java)</p>
 <p>Email: abhinavprakharsrivastav@gmail.com | LinkedIn: linkedin.com/in/abhinav-prakhar-srivastav-031b73361 | GitHub: github.com/abhinavprakharsrivastav-glitch | Instagram: @prakhar_abhinv</p>
@@ -395,55 +371,19 @@ function msg(){return "Hi Abhinav,\n\nI’d like to talk about a project.\n\nWha
 function prev(){$("#prev").textContent=msg()}
 $("#bn").oninput=prev;$("#bm").oninput=prev;prev();
 $("#be").oninput=prev;
-var W3KEY=""; // paste your free Web3Forms access key here (web3forms.com) to get messages straight in your inbox
+var W3KEY="89bb11c5-8afa-4928-a11d-876f192e3ac6"; // paste your free Web3Forms access key here (web3forms.com) to get messages straight in your inbox
 function mailto(){location.href="mailto:"+EMAIL+"?subject="+encodeURIComponent("Project brief"+($("#bn").value?" from "+$("#bn").value:""))+"&body="+encodeURIComponent(msg())}
 $("#send").onclick=function(){
   var n=$("#bn").value.trim(),e=$("#be").value.trim(),m=$("#bm").value.trim(),st=$("#sstat"),btn=$("#send");
   if($("#hp").value)return;
   if(!m){st.textContent="Please write a short message first.";$("#bm").focus();return}
-  btn.disabled=true;st.textContent="Sending…";dbSend(n,e,m).catch(function(){return false}).then(function(saved){send(saved)});return;
-  function send(saved){
-    if(!W3KEY){btn.disabled=false;if(saved){done("Sent! It will show up in Abhinav’s inbox.")}else{st.textContent="Opening your email app…";mailto()}return}
+  if(!W3KEY){st.textContent="Opening your email app…";mailto();return}
   var data={access_key:W3KEY,subject:"Portfolio message"+(n?" from "+n:""),name:n||"Visitor",message:msg()};if(e)data.email=e;
   btn.disabled=true;st.textContent="Sending…";
   fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(data)})
    .then(function(r){return r.json()}).then(function(j){if(!j.success)throw 0;st.textContent="Sent! I’ll reply soon.";party();["#bn","#be","#bm"].forEach(function(s){$(s).value=""});prev()})
-   .catch(function(){st.textContent="Couldn’t send directly, opening your email app instead.";mailto()}).then(function(){btn.disabled=false});}
+   .catch(function(){st.textContent="Couldn’t send directly, opening your email app instead.";mailto()}).then(function(){btn.disabled=false});
 };
-
-// languages: same program in Python, C and Java
-var CODE={
-Python:`for i in range(1, 16):
-    if i % 15 == 0: print("FizzBuzz")
-    elif i % 3 == 0: print("Fizz")
-    elif i % 5 == 0: print("Buzz")
-    else: print(i)`,
-C:`#include <stdio.h>
-
-int main(void) {
-    for (int i = 1; i <= 15; i++) {
-        if (i % 15 == 0) puts("FizzBuzz");
-        else if (i % 3 == 0) puts("Fizz");
-        else if (i % 5 == 0) puts("Buzz");
-        else printf("%d\\n", i);
-    }
-    return 0;
-}`,
-Java:`public class Main {
-    public static void main(String[] args) {
-        for (int i = 1; i <= 15; i++) {
-            if (i % 15 == 0) System.out.println("FizzBuzz");
-            else if (i % 3 == 0) System.out.println("Fizz");
-            else if (i % 5 == 0) System.out.println("Buzz");
-            else System.out.println(i);
-        }
-    }
-}`};
-var CMD={Python:"$ python fizzbuzz.py",C:"$ gcc fizz.c -o fizz && ./fizz",Java:"$ javac Main.java && java Main"},lang="Python";
-function lset(l){lang=l;$("#lcode").textContent=CODE[l];$("#codeout").textContent="";[].forEach.call($("#ltabs").children,function(b){b.setAttribute("aria-pressed",b.textContent===l)})}
-Object.keys(CODE).forEach(function(l){var b=el("button","chip",l);b.type="button";b.setAttribute("aria-pressed","false");b.onclick=function(){lset(l)};$("#ltabs").appendChild(b)});lset("Python");
-$("#lrun").onclick=function(){var o=[CMD[lang]];for(var i=1;i<=15;i++)o.push(i%15===0?"FizzBuzz":i%3===0?"Fizz":i%5===0?"Buzz":i);$("#codeout").textContent=o.join("\n")};
-$("#lcopy").onclick=function(){if(navigator.clipboard)navigator.clipboard.writeText(CODE[lang]).then(function(){toast("Code copied")})};
 
 // roadmap (edit these lists as you learn)
 var ROAD=[["Known","done",["Python","C","Java","Problem solving"]],["Learning now","now",["HTML","CSS","JavaScript"]],["Next up","next",["React","Node.js","Databases","Deploying sites"]]];
@@ -478,14 +418,12 @@ $("#tip").textContent="Dev tip of the day: "+TIPS[Math.floor(Date.now()/864e5)%T
 addEventListener("scroll",function(){$("#up").classList.toggle("on",scrollY>700)},{passive:true});
 $("#up").onclick=function(){scrollTo({top:0,behavior:reduce?"auto":"smooth"})};
 
-// learning log with topic filter (edit these notes)
-var LOG=[["Web dev","Starting HTML and CSS","Learning how a page is structured and styled. Replace this with your own note."],["Python","Practice problems","Solving small problems to get faster with loops and functions. Replace this with your own note."],["Java","Object-oriented basics","Classes and objects, and how they compare with C structs. Replace this with your own note."],["C","Pointers and memory","Understanding how memory works. Replace this with your own note."]],lf="All";
-function lrender(){var w=$("#logs");w.innerHTML="";LOG.forEach(function(x){if(lf!=="All"&&x[0]!==lf)return;var d=el("details");d.appendChild(el("summary","",x[1]+" ("+x[0]+")"));d.appendChild(el("p","",x[2]));w.appendChild(d)})}
-["All","Python","C","Java","Web dev"].forEach(function(t){var b=el("button","chip",t);b.type="button";b.setAttribute("aria-pressed",t===lf);b.onclick=function(){lf=t;[].forEach.call($("#logchips").children,function(c){c.setAttribute("aria-pressed",c.textContent===t)});lrender()};$("#logchips").appendChild(b)});lrender();
+// languages tabs
+["Python","C","Java"].forEach(function(l,i){var b=el("button","chip",l);b.type="button";b.setAttribute("aria-pressed",i===0);b.onclick=function(){[].forEach.call($("#ltabs").children,function(x){x.setAttribute("aria-pressed",x===b)})};$("#ltabs").appendChild(b)});
 
 // highlight the nav link of the section you are reading
 var spy=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)[].forEach.call(document.querySelectorAll(".nav a"),function(a){a.style.color=a.getAttribute("href")==="#"+e.target.id?"var(--a)":""})})},{rootMargin:"-40% 0px -55% 0px"});
-["about","languages","roadmap","work","education","tools","algo","services","log","resume-sec","contact"].forEach(function(id){var s=document.getElementById(id);s&&spy.observe(s)});
+["about","languages","roadmap","work","education","services","resume-sec","contact"].forEach(function(id){var s=document.getElementById(id);s&&spy.observe(s)});
 
 // services, git-log journey, g-key shortcuts
 [["Python programs","Scripts and small tools that automate boring work."],["C and Java programs","Clean, commented programs and small utilities."],["Simple web pages","Responsive pages in HTML, CSS and JavaScript, which I\u2019m learning now."]].forEach(function(x){
@@ -495,62 +433,10 @@ var GL=$("#glog");[].forEach.call(document.querySelectorAll(".tl li"),function(l
   l.appendChild(el("span","gh",hash7(m)+" "));l.appendChild(document.createTextNode(m+" "));l.appendChild(el("span","gd","("+d+")"));GL.appendChild(l)});
 function jview(g){GL.hidden=!g;document.querySelector(".tl").hidden=g;$("#jt").setAttribute("aria-pressed",!g);$("#jg").setAttribute("aria-pressed",g)}
 $("#jt").onclick=function(){jview(false)};$("#jg").onclick=function(){jview(true)};
-var gk=false,GM={a:"about",l:"languages",r:"roadmap",w:"work",v:"services",j:"journey",c:"contact",t:"tools",z:"algo"};
+var gk=false,GM={a:"about",l:"languages",r:"roadmap",w:"work",v:"services",j:"journey",c:"contact"};
 addEventListener("keydown",function(e){if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)||e.ctrlKey||e.metaKey||e.altKey)return;
   if(gk){gk=false;var s=document.getElementById(GM[e.key]);if(s)s.scrollIntoView({behavior:reduce?"auto":"smooth"});return}
   if(e.key==="g")gk=true});
-
-// dev tools, sorting visualizer, text size
-function tb(l,f){var b=el("button","btn",l);b.type="button";b.onclick=f;return b}
-var _tc=null;
-var TOOLS={
-"JSON":function(p){var t=el("textarea"),o=el("pre"),r=el("div","btns");t.placeholder='Paste JSON, e.g. {"name":"Abhinav"}';o.style.whiteSpace="pre-wrap";
-  function go(n){try{o.textContent=JSON.stringify(JSON.parse(t.value),null,n)}catch(e){o.textContent="Invalid JSON: "+e.message}}
-  r.appendChild(tb("Format",function(){go(2)}));r.appendChild(tb("Minify",function(){go(0)}));p.appendChild(t);p.appendChild(r);p.appendChild(o)},
-"Base64":function(p){var t=el("textarea"),o=el("pre"),r=el("div","btns");t.placeholder="Type text or Base64 here";o.style.whiteSpace="pre-wrap";
-  r.appendChild(tb("Encode",function(){o.textContent=btoa(String.fromCharCode.apply(null,new TextEncoder().encode(t.value)))}));
-  r.appendChild(tb("Decode",function(){try{o.textContent=new TextDecoder().decode(Uint8Array.from(atob(t.value.trim()),function(c){return c.charCodeAt(0)}))}catch(e){o.textContent="That is not valid Base64"}}));
-  p.appendChild(t);p.appendChild(r);p.appendChild(o)},
-"Colour":function(p){var c=el("input"),o=el("pre");c.type="color";c.value="#7dffc4";c.style.cssText="width:6rem;height:3rem;padding:0";
-  function u(){var h=c.value;o.textContent=h.toUpperCase()+"\nrgb("+parseInt(h.slice(1,3),16)+", "+parseInt(h.slice(3,5),16)+", "+parseInt(h.slice(5,7),16)+")";o.style.borderLeft="14px solid "+h}
-  c.oninput=u;u();p.appendChild(c);p.appendChild(o)},
-"Timestamp":function(p){var i=el("input","f"),o=el("pre"),r=el("div","btns");i.type="number";i.placeholder="Unix seconds, e.g. 1700000000";o.style.whiteSpace="pre-wrap";
-  function u(){var v=+i.value;if(i.value===""||isNaN(v)){o.textContent="Enter a number";return}try{o.textContent=new Date(v*1000).toISOString()+"\n"+new Date(v*1000).toLocaleString()}catch(e){o.textContent="Out of range"}}
-  i.oninput=u;r.appendChild(tb("Use now",function(){i.value=Math.floor(Date.now()/1000);u()}));p.appendChild(i);p.appendChild(r);p.appendChild(o);u()},
-"Mock review":function(p){var k=el("input","f"),r=el("input","f"),o=el("pre"),b=el("div","btns"),h=el("p","sub");h.style.margin="0";h.textContent="A tiny demo of the idea behind my Exam-Tracker project.";
-  k.placeholder="Answer key, e.g. ABCDA";r.placeholder="Your answers, use - to skip, e.g. ABCC-";o.style.whiteSpace="pre-wrap";
-  b.appendChild(tb("Check",function(){var K=k.value.toUpperCase().replace(/\s/g,""),R=r.value.toUpperCase().replace(/\s/g,""),c=0,w=0,sk=0,rows=[];
-    if(!K){o.textContent="Enter the answer key first.";return}
-    for(var i=0;i<K.length;i++){var a=R[i]||"-";if(a==="-"){sk++;rows.push((i+1)+": skipped (key "+K[i]+")")}else if(a===K[i])c++;else{w++;rows.push((i+1)+": wrong, you chose "+a+", key "+K[i])}}
-    o.textContent="Correct: "+c+"   Wrong: "+w+"   Skipped: "+sk+"\nScore: "+(c*5-w)+" / "+K.length*5+" (+5 right, -1 wrong)\nAccuracy: "+(c+w?Math.round(c/(c+w)*100):0)+"%"+(rows.length?"\n\nTo review:\n"+rows.join("\n"):"\n\nPerfect!")}));
-  p.appendChild(h);p.appendChild(k);p.appendChild(r);p.appendChild(b);p.appendChild(o)},
-"Home loan EMI":function(p){var a=el("input","f"),rt=el("input","f"),y=el("input","f"),o=el("pre");a.type=rt.type=y.type="number";
-  a.placeholder="Loan amount, e.g. 2500000";rt.placeholder="Yearly interest %, e.g. 8.5";y.placeholder="Years, e.g. 20";
-  function u(){var P=+a.value,r=+rt.value/1200,n=+y.value*12;if(!P||!n||rt.value===""){o.textContent="Fill in all three boxes.";return}
-    var e=r===0?P/n:P*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1);o.textContent="Monthly EMI: "+Math.round(e).toLocaleString("en-IN")+"\nTotal paid: "+Math.round(e*n).toLocaleString("en-IN")+"\nTotal interest: "+Math.round(e*n-P).toLocaleString("en-IN")}
-  [a,rt,y].forEach(function(i){i.oninput=u;p.appendChild(i)});p.appendChild(o);u()},
-"Focus timer":function(p){var secs=1500,run=null,d=el("div"),r=el("div","btns");d.style.cssText="font:800 3.5rem var(--disp);color:var(--a)";
-  function show(){d.textContent=("0"+Math.floor(secs/60)).slice(-2)+":"+("0"+secs%60).slice(-2)}
-  function stop(){clearInterval(run);run=null}_tc=stop;
-  r.appendChild(tb("Start / Pause",function(){if(run){stop();return}run=setInterval(function(){secs--;show();if(secs<=0){stop();toast("Time for a break!")}},1000)}));
-  r.appendChild(tb("25 min",function(){stop();secs=1500;show()}));r.appendChild(tb("5 min",function(){stop();secs=300;show()}));p.appendChild(d);p.appendChild(r);show()}
-};
-function tshow(n){if(_tc){_tc();_tc=null}var p=$("#tpanel");p.innerHTML="";TOOLS[n](p);[].forEach.call($("#ttabs").children,function(b){b.setAttribute("aria-pressed",b.textContent===n)})}
-Object.keys(TOOLS).forEach(function(n){var b=el("button","chip",n);b.type="button";b.setAttribute("aria-pressed","false");b.onclick=function(){tshow(n)};$("#ttabs").appendChild(b)});tshow("JSON");
-
-// sorting visualizer
-var A=[],alg="Bubble",srun=false;
-function sleep(ms){return new Promise(function(r){setTimeout(r,reduce?0:ms)})}
-function bdraw(h){var b=$("#bars");b.innerHTML="";A.forEach(function(v,i){var e=el("i");e.style.height=v+"%";if(h&&h.indexOf(i)>-1)e.className="cmp";b.appendChild(e)})}
-function shuf(){if(srun)return;A=[];for(var i=0;i<24;i++)A.push(10+Math.floor(Math.random()*90));bdraw();$("#astat").textContent="Pick an algorithm and press Sort."}
-async function sortIt(){if(srun)return;srun=true;var c=0,n=A.length,i,j,t,m,k;
-  if(alg==="Bubble"){for(i=0;i<n;i++)for(j=0;j<n-i-1;j++){c++;bdraw([j,j+1]);if(A[j]>A[j+1]){t=A[j];A[j]=A[j+1];A[j+1]=t}await sleep(25)}}
-  else if(alg==="Selection"){for(i=0;i<n;i++){m=i;for(j=i+1;j<n;j++){c++;bdraw([m,j]);if(A[j]<A[m])m=j;await sleep(25)}t=A[i];A[i]=A[m];A[m]=t}}
-  else{for(i=1;i<n;i++){k=A[i];j=i-1;while(j>=0&&A[j]>k){c++;A[j+1]=A[j];j--;bdraw([j+1,i]);await sleep(25)}A[j+1]=k}}
-  bdraw();[].forEach.call($("#bars").children,function(e){e.className="done"});$("#astat").textContent=alg+" sort finished after "+c+" comparisons or shifts.";srun=false}
-["Bubble","Selection","Insertion"].forEach(function(n){var b=el("button","chip",n);b.type="button";b.setAttribute("aria-pressed",n===alg);
-  b.onclick=function(){if(srun)return;alg=n;[].forEach.call($("#alg").children,function(x){x.setAttribute("aria-pressed",x.textContent===n)})};$("#alg").appendChild(b)});
-$("#asort").onclick=sortIt;$("#ashuf").onclick=shuf;shuf();
 
 // text size
 var fs=100;function fsz(d){fs=d?Math.min(140,Math.max(80,fs+d)):100;document.documentElement.style.fontSize=fs+"%"}
@@ -569,7 +455,7 @@ function go(id){return function(){var e=document.getElementById(id);e&&e.scrollI
 var CMDS=[["Go to About","#about",go("about")],["Go to Work","#work",go("work")],["Go to Journey","#journey",go("journey")],
  ["Go to FAQ","#faq",go("faq")],["Go to Contact","#contact",go("contact")],["Open GitHub","link",function(){open(GH,"_blank","noopener")}],
  ["Copy email","copy",copyMail],["Download résumé","pdf",printCV],["Open LinkedIn","link",function(){open(LI,"_blank","noopener")}],["Open Instagram","link",function(){open(IG,"_blank","noopener")}],
- ["Go to Languages","#languages",go("languages")],["Go to Services","#services",go("services")],["Go to Roadmap","#roadmap",go("roadmap")],["Go to Education","#education",go("education")],["Go to Résumé","#resume-sec",go("resume-sec")],["Go to Learning log","#log",go("log")],["Go to Dev tools","#tools",go("tools")],["Go to Visualizer","#algo",go("algo")],["Bigger text","a11y",function(){fsz(10)}],["Smaller text","a11y",function(){fsz(-10)}],["Reset text size","a11y",function(){fsz(0)}],["High contrast","a11y",function(){document.documentElement.classList.toggle("hc")}],["Share this site","share",share],["Throw confetti","fun",party],["Back to top","top",go("top")]];
+ ["Go to Languages","#languages",go("languages")],["Go to Services","#services",go("services")],["Go to Roadmap","#roadmap",go("roadmap")],["Go to Education","#education",go("education")],["Go to Résumé","#resume-sec",go("resume-sec")],["Bigger text","a11y",function(){fsz(10)}],["Smaller text","a11y",function(){fsz(-10)}],["Reset text size","a11y",function(){fsz(0)}],["High contrast","a11y",function(){document.documentElement.classList.toggle("hc")}],["Share this site","share",share],["Throw confetti","fun",party],["Back to top","top",go("top")]];
 var pal=$("#pal"),pin=$("#pin"),pl=$("#plist"),ps=0,cur=[];
 function draw(){var q=pin.value.toLowerCase();cur=CMDS.filter(function(c){return c[0].toLowerCase().indexOf(q)>-1}).slice(0,8);if(ps>=cur.length)ps=0;pl.innerHTML="";
   cur.forEach(function(c,i){var li=el("li");li.setAttribute("aria-selected",i===ps);li.appendChild(el("span","",c[0]));li.appendChild(el("small","",c[1]));li.onclick=function(){exec(i)};pl.appendChild(li)})}
